@@ -1,0 +1,684 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3.2rem, 6vw, 5.5rem);
+  padding: clamp(2.4rem, 5vw, 4.5rem)
+    clamp(1.5rem, 7vw, 6rem)
+    clamp(3.2rem, 7vw, 5.5rem);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2.5rem, 5vw, 4rem);
+  align-items: center;
+  position: relative;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.heroBrand {
+  display: inline-flex;
+  align-items: center;
+  margin-top: -2.5rem;
+  gap: 0.9rem;
+  padding: 0.85rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--shadow-soft);
+  color: var(--accent-strong);
+  max-width: max-content;
+}
+
+.heroBrandLogo {
+  width: 2.2rem;
+  height: 2.2rem;
+  object-fit: contain;
+}
+
+.heroBrandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.heroBrandName {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.heroBrandTagline {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+.heroTitle {
+  font-size: clamp(2.7rem, 4vw, 3.8rem);
+  max-width: 22ch;
+}
+
+.heroParagraph {
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  color: var(--muted);
+  max-width: 52ch;
+}
+
+.ctaGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  padding: 0.85rem 1.6rem;
+  font-weight: 600;
+  font-size: 0.98rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.cta svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
+.ctaPrimary {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.ctaPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+.ctaSecondary {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: rgba(185, 108, 74, 0.25);
+  color: var(--accent-strong);
+  backdrop-filter: blur(6px);
+}
+
+.ctaSecondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(185, 108, 74, 0.45);
+}
+
+.heroMeta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.heroMeta dt {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: var(--foreground);
+}
+
+.heroMeta dd {
+  margin: 0;
+}
+
+.heroShowcase {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+}
+
+.heroGlow {
+  position: absolute;
+  inset: 16% 8%;
+  border-radius: 36px;
+  background: radial-gradient(
+    circle at 30% 20%,
+    rgba(255, 214, 191, 0.5),
+    rgba(185, 108, 74, 0.15) 55%,
+    transparent 85%
+  );
+  filter: blur(4px);
+  z-index: 1;
+}
+
+.heroCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2.4rem 2rem;
+  border-radius: var(--border-radius-lg);
+  color: #fff;
+  min-width: 220px;
+  min-height: 300px;
+  box-shadow: 0 22px 40px rgba(53, 27, 18, 0.25);
+  z-index: 2;
+  overflow: hidden;
+}
+
+.heroCardPrimary {
+  background: linear-gradient(155deg, #39231d 0%, #b96c4a 100%);
+  transform: rotate(-4deg) translateX(-10px);
+}
+
+.heroCardSecondary {
+  background: linear-gradient(155deg, #4b2d5f 0%, #251036 100%);
+  transform: rotate(8deg) translateX(40px);
+  margin-top: 2.8rem;
+  min-height: 240px;
+}
+
+.cardLabel {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.cardPrice {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin-top: 0.25rem;
+}
+
+.cardBadge {
+  position: absolute;
+  top: 1.4rem;
+  right: 1.4rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(4px);
+}
+
+.sectionHeading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-width: 62ch;
+}
+
+.sectionHeading > h2 {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+}
+
+.sectionHeading > p {
+  font-size: 1.02rem;
+}
+
+.sectionEyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-strong);
+}
+
+.collections {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 4vw, 3rem);
+}
+
+.collectionGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.collectionCard {
+  padding: 2.2rem;
+  border-radius: var(--border-radius-md);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  border: 1px solid rgba(185, 108, 74, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.collectionCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-medium);
+}
+
+.collectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.collectionHeader h3 {
+  font-size: 1.45rem;
+}
+
+.collectionHeader span {
+  font-size: 0.92rem;
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+.collectionList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.collectionList li {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1.4;
+}
+
+.collectionList li::before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-right: 0.6rem;
+  margin-top: 0.35rem;
+}
+
+.collectionLink {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: var(--accent-strong);
+}
+
+.collectionLink svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.collectionEarth {
+  background: linear-gradient(
+      135deg,
+      rgba(185, 108, 74, 0.15),
+      rgba(255, 255, 255, 0.9)
+    ),
+    rgba(255, 255, 255, 0.85);
+}
+
+.collectionNoir {
+  background: linear-gradient(
+      135deg,
+      rgba(97, 78, 120, 0.18),
+      rgba(255, 255, 255, 0.9)
+    ),
+    rgba(255, 255, 255, 0.85);
+}
+
+.collectionSun {
+  background: linear-gradient(
+      135deg,
+      rgba(240, 183, 125, 0.18),
+      rgba(255, 255, 255, 0.92)
+    ),
+    rgba(255, 255, 255, 0.9);
+}
+
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: center;
+}
+
+.storyVisual {
+  position: relative;
+  height: clamp(320px, 45vw, 420px);
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 20% 20%,
+    rgba(185, 108, 74, 0.35),
+    rgba(56, 25, 18, 0.85)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.storyFrame {
+  width: 80%;
+  height: 70%;
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  border-radius: 26px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 1.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-size: 1rem;
+  /* background image for Est. 2025 area */
+  background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url('/images/est2025.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.storyLabel {
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.storyOverlay {
+  position: absolute;
+  bottom: 12%;
+  right: -10%;
+  background: rgba(255, 255, 255, 0.86);
+  color: var(--foreground);
+  padding: 1.4rem 1.6rem;
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow-soft);
+  width: min(240px, 70%);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.storyContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.storyList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.storyList li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-left: 1rem;
+  border-left: 2px solid rgba(185, 108, 74, 0.3);
+}
+
+.storyList li span {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--foreground);
+}
+
+.storyList li p {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.highlightCard {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: var(--border-radius-md);
+  padding: 2.1rem;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(185, 108, 74, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.highlightCard h3 {
+  font-size: 1.3rem;
+}
+
+.socials {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 4vw, 3.2rem);
+}
+
+.socialButtonGroup {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.socialButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.1rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: var(--border-radius-sm);
+  color: var(--foreground);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.socialButton:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-medium);
+}
+
+.socialIconWrap {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.socialIconWrap svg {
+  display: block;
+  margin: 0;
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.socialCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.socialName {
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+
+.socialCaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.socialButton svg:last-child {
+  width: 1.15rem;
+  height: 1.15rem;
+  color: var(--accent-strong);
+}
+
+.socialWhatsapp {
+  background: linear-gradient(
+      135deg,
+      rgba(18, 140, 126, 0.18),
+      rgba(255, 255, 255, 0.9)
+    ),
+    rgba(255, 255, 255, 0.85);
+}
+
+.socialInstagram {
+  background: linear-gradient(
+      135deg,
+      rgba(217, 70, 239, 0.16),
+      rgba(255, 214, 102, 0.16)
+    ),
+    rgba(255, 255, 255, 0.86);
+}
+
+.socialFacebook {
+  background: linear-gradient(
+      135deg,
+      rgba(59, 89, 152, 0.18),
+      rgba(255, 255, 255, 0.86)
+    ),
+    rgba(255, 255, 255, 0.86);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border-top: 1px solid rgba(185, 108, 74, 0.18);
+  padding-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.footerMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.footer a {
+  font-weight: 600;
+}
+
+@media (max-width: 1080px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .heroShowcase {
+    min-height: 360px;
+    margin-top: clamp(1.6rem, 4vw, 2.6rem);
+  }
+
+  .collectionGrid,
+  .highlights,
+  .socialButtonGroup {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .story {
+    grid-template-columns: 1fr;
+  }
+
+  .storyVisual {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 3rem 1.4rem 4rem;
+  }
+
+  .heroBrand {
+    align-self: center;
+    text-align: center;
+  }
+
+  .heroBrandText {
+    align-items: center;
+  }
+  .heroTitle {
+    font-size: clamp(2.3rem, 8vw, 2.7rem);
+  }
+
+  .heroMeta {
+    grid-template-columns: 1fr;
+  }
+
+  .collectionGrid,
+  .highlights,
+  .socialButtonGroup {
+    grid-template-columns: 1fr;
+  }
+
+  .socialButton {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .socialButton svg:last-child {
+    align-self: flex-end;
+  }
+
+  .storyOverlay {
+    position: static;
+    margin-top: 1.2rem;
+    width: auto;
+  }
+
+  .storyFrame {
+    width: 88%;
+    height: 68%;
+  }
+}
+
+@media (max-width: 520px) {
+  .ctaGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .heroCardPrimary,
+  .heroCardSecondary {
+    transform: none;
+    margin: 0;
+  }
+
+  .heroShowcase {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .heroCard {
+    width: 100%;
+  }
+}
